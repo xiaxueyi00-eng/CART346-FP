@@ -392,6 +392,30 @@
       "level": 0.7
     },
     {
+      "at": "5:30",
+      "groups": "AB",
+      "play": "C10-S03-Wind",
+      "loop": true,
+      "ratio": 1.0,
+      "fade": 5,
+      "level": 0.5
+    },
+    {
+      "at": "5:35",
+      "groups": "CD",
+      "play": "C10-S03-Wind",
+      "loop": true,
+      "ratio": 0.85,
+      "fade": 5,
+      "level": 0.6
+    },
+    {
+      "at": "6:00",
+      "groups": "all",
+      "stop": "C10-S03-Wind",
+      "fade": 10
+    },
+    {
       "at": "6:05",
       "groups": "CD",
       "stop": "xiaxueyi00-eng/C10-S05-sci-fi-ambient_FAV",
