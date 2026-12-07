@@ -32,7 +32,7 @@ Fractured Time explores the beauty of imperfection through broken sounds and irr
 | `audio/scherzeraran/bell.wav`                         | Bell sound                | Aran Scherzer   |
 | `audio/scherzeraran/bowl.wav`                         | Bowl sound                | Aran Scherzer   |
 | `audio/scherzeraran/calm-pad.wav`                     | Soft ambient sound        | Aran Scherzer   |
-| `audio/scherzeraran/drip.wav`                         | Water dripping            | Aran Scherzer   |
+| `audio/scherzeraran/drip.wav`                         | Water dripping            | [Spanrucker]([url](https://freesound.org/people/spanrucker/sounds/466559/))      |
 | `audio/scherzeraran/Harsh-rain.wav`                   | Heavy rain sound          | Aran Scherzer   |
 | `audio/scherzeraran/swell.wav`                        | Gradually rising sound    | Aran Scherzer   |
 | `audio/scherzeraran/wave.wav`                         | Wave sound                | Aran Scherzer   |
