@@ -5,7 +5,7 @@ Theme: Beautiful Failure
 Members: Xueyi Xia, Aran Scherzer, Ashany Sithat
 
 ## Program note
-Fractured Time explores the beauty of imperfection through broken sounds and irregular rhythms. Instead of seeing failure as something pejorative, we explore the beautifully unexpected changes in unstable moments as part of our creative process. Combining drones, overlapping sound, repetition and silence, we create a changing soundscape that makes for a unique and altered experience of time. See the progression through its serene and “meditative” sounds that slowly develops into an abstract and noise-like fragmented piece. Experience these sounds gathered from field recordings, MAX patches and audio-processing effects and discover the unexpected connections between these sound forms and observe the beauty in chaos.
+Fractured Time explores the beauty of imperfection through broken sounds and irregular rhythms. Instead of seeing failure as something pejorative, we explore the beautifully unexpected changes in unstable moments as part of our creative process. Combining drones, overlapping sound, repetition and silence, we create a changing soundscape that makes for a unique and altered experience of time. See the progression through its serene and “meditative” sounds that slowly develops into an abstract and noise-like fragmented piece. It opens with a soft pad, a singing bowl and a bell passed from group to group around the room. In the middle, footsteps circle the audience over a ticking clock as the four groups drift apart, then snap back into unison. After a gong, each group breaks off on its own path, stretching, speeding up and fragmenting its sounds until a final swell cuts off. Experience these sounds gathered from field recordings, MAX patches and audio-processing effects and discover the unexpected connections between these sound forms and observe the beauty in chaos. We recorded and created a bell, a singing bowl, waves, rain, wind, a gong, a pole, rocks and buzzing textures, then broke them further with extreme changes of speed and pitch. Footsteps (MalikArsYasakani), a ticking clock (OwlStorm), rain (deadrobotmusic), a sci-fi drone (LookIMadeAThing) and a water drop (spanrucker) come from Freesound under CC0, 
 
 ## Sounds
 
@@ -31,7 +31,6 @@ Fractured Time explores the beauty of imperfection through broken sounds and irr
 | `audio/scherzeraran/bell.wav`                         | Bell sound                | Aran Scherzer   |
 | `audio/scherzeraran/bowl.wav`                         | Bowl sound                | Aran Scherzer   |
 | `audio/scherzeraran/calm-pad.wav`                     | Soft ambient sound        | Aran Scherzer   |
-| `audio/scherzeraran/drip.wav`                         | Water dripping            | [Spanrucker]([url](https://freesound.org/people/spanrucker/sounds/466559/))      |
 | `audio/scherzeraran/Harsh-rain.wav`                   | Heavy rain sound          | Aran Scherzer   |
 | `audio/scherzeraran/swell.wav`                        | Gradually rising sound    | Aran Scherzer   |
 | `audio/scherzeraran/wave.wav`                         | Wave sound                | Aran Scherzer   |
