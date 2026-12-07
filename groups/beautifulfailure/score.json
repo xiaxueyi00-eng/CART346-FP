@@ -234,7 +234,7 @@
       "fade": 2,
       "level": 0.5
     },
-  {
+    {
       "at": "3:30",
       "groups": "BD",
       "play": "xiaxueyi00-eng/C10-S03-rain",
@@ -409,7 +409,7 @@
       "stop": "all",
       "fade": 16
     },
-     {
+    {
       "at": "6:26",
       "groups": "AB",
       "play": "demo/swell",
@@ -610,7 +610,7 @@
       "groups": "C",
       "level": 0
     },
-     {
+    {
       "at": "6:59",
       "groups": "C",
       "rate": 20,
@@ -618,7 +618,7 @@
     },
     {
       "at": "7:00",
-      "groups": "C", 
+      "groups": "C",
       "level": 0.4,
       "rate": 3
     },
@@ -628,7 +628,7 @@
       "stop": "C10-S03-Wind",
       "fade": 0
     },
-  {
+    {
       "at": "7:02",
       "groups": "C",
       "play": "C10-S03-Wind",
@@ -840,7 +840,7 @@
     {
       "at": "6:53",
       "groups": "B",
-      "sound": "C08-S02-Suffocate", 
+      "sound": "C08-S02-Suffocate",
       "level": 0
     },
     {
@@ -1010,7 +1010,7 @@
       "sound": "C08-S03-Buzz.wav",
       "level": 0
     },
-       {
+    {
       "at": "7:58",
       "groups": "A",
       "play": "C08-S03-Buzz.wav",
@@ -1041,7 +1041,7 @@
       "play": "xiaxueyi00-eng/C10-S02-clock-ticking",
       "ratio": 6
     },
-   {
+    {
       "at": "9:26",
       "groups": "D",
       "stop": "xiaxueyi00-eng/C10-S02-clock-ticking"
@@ -1103,7 +1103,7 @@
       "groups": "CD",
       "play": "demo/swell",
       "ratio": 0.8,
-      "level": 0.4  
+      "level": 0.4
     },
     {
       "at": "9:39",
@@ -1127,7 +1127,7 @@
       "fade": 4,
       "ratio": 2
     },
-     {
+    {
       "at": "8:08",
       "groups": "D",
       "stop": "C08-S02-Suffocate",
@@ -1140,13 +1140,13 @@
       "fade": 4,
       "ratio": 1
     },
-     {
+    {
       "at": "8:12",
       "groups": "A",
       "stop": "C08-S02-Suffocate",
       "fade": 4
     },
-  {
+    {
       "at": "8:55",
       "groups": "all",
       "play": "xiaxueyi00-eng/C10-S04-time-warp",
@@ -1154,7 +1154,7 @@
       "ratio": 0.1,
       "level": 0.1
     },
-  {
+    {
       "at": "8:55",
       "groups": "all",
       "sound": "xiaxueyi00-eng/C10-S04-time-warp",
@@ -1163,7 +1163,7 @@
       "level": 0.8,
       "fade": 30
     },
-     {
+    {
       "at": "9:30",
       "groups": "all",
       "stop": "xiaxueyi00-eng/C10-S04-time-warp",
