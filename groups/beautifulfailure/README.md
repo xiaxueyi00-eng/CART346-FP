@@ -5,7 +5,6 @@ Theme: Beautiful Failure
 Members: Xueyi Xia, Aran Scherzer, Ashany Sithat
 
 ## Program note
-
 Fractured Time explores the beauty of imperfection through broken sounds and irregular rhythms. Instead of seeing failure as something pejorative, we explore the beautifully unexpected changes in unstable moments as part of our creative process. Combining drones, overlapping sound, repetition and silence, we create a changing soundscape that makes for a unique and altered experience of time. See the progression through its serene and “meditative” sounds that slowly develops into an abstract and noise-like fragmented piece. Experience these sounds gathered from field recordings, MAX patches and audio-processing effects and discover the unexpected connections between these sound forms and observe the beauty in chaos.
 
 ## Sounds
@@ -25,7 +24,7 @@ Fractured Time explores the beauty of imperfection through broken sounds and irr
 | `audio/ashanyy/C10-S01-Brooding.wav`                  | Dark ambient sound        | Ashany Sithat   |
 | `audio/ashanyy/C10-S02-Gong.wav`                      | Gong sound                | Ashany Sithat   |
 | `audio/ashanyy/C10-S03-Wind.wav`                      | Wind sound                | Ashany Sithat   |
-| `audio/ashanyy/C08-S03-Buzz`                          | Buzzing Sound             | Ashany Sithat   |
+| `audio/ashanyy/C08-S03-Buzz.wav`                      | Buzzing Sound             | Ashany Sithat   |
 | `audio/ashanyy/C10-S04-Pole.wav`                      | Pole sound                | Ashany Sithat   |
 | `audio/ashanyy/C10-S05-Rocks_FAV.wav`                 | Rock sound                | Ashany Sithat   |
 | `audio/scherzeraran/bell-broken.wav`                  | Broken bell sound         | Aran Scherzer   |
